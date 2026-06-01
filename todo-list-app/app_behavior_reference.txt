@@ -1,0 +1,14 @@
+La aplicación utiliza Room Database para almacenar tareas localmente.
+
+El usuario puede escribir una tarea en un TextField
+y guardarla mediante un botón.
+
+Las tareas se almacenan en una base de datos local.
+
+El DAO proporciona acceso a los datos.
+
+Flow permite que la lista se actualice automáticamente
+cuando los datos cambian.
+
+Las tareas permanecen disponibles incluso después
+de cerrar y volver a abrir la aplicación.
